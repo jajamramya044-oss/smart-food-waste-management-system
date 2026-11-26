@@ -1,0 +1,201 @@
+
+/* Common module styling */
+.user-management,
+.ngo-verification,
+.restaurant-verification,
+.donation-monitoring,
+.analytics,
+.food-centers,
+.food-availability,
+.my-requests {
+  width: 100%;
+  padding: 20px;
+  color: #24332b;
+}
+
+.user-management h2,
+.ngo-verification h2,
+.restaurant-verification h2,
+.donation-monitoring h2,
+.analytics h2,
+.food-centers h2,
+.food-availability h2,
+.my-requests h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+  color: #173d2b;
+}
+
+.user-management p,
+.ngo-verification p,
+.restaurant-verification p,
+.donation-monitoring p,
+.analytics p,
+.food-centers p,
+.food-availability p,
+.my-requests > p {
+  color: #718078;
+  margin-bottom: 20px;
+}
+
+/* Tables */
+.user-management table,
+.ngo-verification table,
+.restaurant-verification table,
+.donation-monitoring table,
+.my-requests table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.user-management th,
+.ngo-verification th,
+.restaurant-verification th,
+.donation-monitoring th,
+.my-requests th {
+  background: #eaf5ed;
+  color: #245d3b;
+  text-align: left;
+  padding: 15px;
+}
+
+.user-management td,
+.ngo-verification td,
+.restaurant-verification td,
+.donation-monitoring td,
+.my-requests td {
+  padding: 14px;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.user-management button,
+.ngo-verification button,
+.restaurant-verification button,
+.my-requests button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  background: #23864b;
+  color: white;
+  cursor: pointer;
+}
+
+.user-management button:hover,
+.ngo-verification button:hover,
+.restaurant-verification button:hover,
+.my-requests button:hover {
+  background: #176638;
+}
+
+/* Request summary */
+.request-summary,
+.analytics-cards,
+.donation-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.request-summary > div,
+.analytics-cards > div,
+.donation-summary > div {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5eee7;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.request-summary h3,
+.analytics-cards h3,
+.donation-summary h3 {
+  font-size: 27px;
+  color: #23864b;
+  margin-bottom: 5px;
+}
+
+/* Food cards */
+.center-card,
+.food-card {
+  background: white;
+  border: 1px solid #e5eee7;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.center-card h3,
+.food-card h3 {
+  color: #245d3b;
+  margin-bottom: 10px;
+}
+
+/* Search inputs */
+.user-management input,
+.food-centers input,
+.food-availability input {
+  padding: 11px 14px;
+  border: 1px solid #d5e2d8;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 350px;
+  margin-bottom: 18px;
+  outline: none;
+}
+
+.user-management input:focus,
+.food-centers input:focus,
+.food-availability input:focus {
+  border-color: #23864b;
+}
+
+/* Status labels */
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fff4d6;
+  color: #a66b00;
+}
+
+.status.approved,
+.status.available {
+  background: #e0f5e7;
+  color: #20733b;
+}
+
+.status.rejected,
+.status.cancelled {
+  background: #fde7e7;
+  color: #bd3030;
+}
+
+.no-data {
+  text-align: center;
+  padding: 25px;
+  color: #89958d;
+}
+
+@media (max-width: 768px) {
+  .user-management,
+  .ngo-verification,
+  .restaurant-verification,
+  .donation-monitoring,
+  .analytics,
+  .food-centers,
+  .food-availability,
+  .my-requests {
+    padding: 10px;
+    overflow-x: auto;
+  }
+}
