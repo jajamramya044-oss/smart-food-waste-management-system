@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FoodRescue - Smart Food Waste Management System
 
 React + Vite + React Router + LocalStorage. No backend.
@@ -35,3 +36,6 @@ Admin accounts cannot self-register. The admin creates other admins from User Ma
 
 ## Reset demo data
 Open the browser console and run: localStorage.clear(); location.reload()
+=======
+# smart-food-waste-management-system
+>>>>>>> 3e4bf89c5649be907512e03eccfd5b887777d2c5
